@@ -1,201 +1,243 @@
 # COS 101 Assignment: Multilingual Dictionary Program
 
+from tkinter import *
+from tkinter import ttk
+
 hausa_dictionary = {
-    "zo": "come",
-    "je": "go",
-    "ci": "eat",
-    "sha": "drink",
-    "bacci": "sleep",
-    "sani": "know",
-    "gida": "house",
-    "ruwa": "water",
-    "abinci": "food",
-    "wuta": "fire",
-    "mota": "car",
-    "kirki": "good",
-    "maka": "school",
-    "kudi": "money",
-    "yau": "today",
-    "gobe": "tomorrow",
-    "kifi": "fish",
-    "nama": "meat",
-    "doki": "horse",
-    "uwa": "mother"
+    "come": "zo",
+    "go": "je",
+    "eat": "ci",
+    "drink": "sha",
+    "sleep": "bacci",
+    "know": "sani",
+    "house": "gida",
+    "water": "ruwa",
+    "food": "abinci",
+    "fire": "wuta",
+    "car": "mota",
+    "good": "kirki",
+    "school": "maka",
+    "money": "kudi",
+    "today": "yau",
+    "tomorrow": "gobe",
+    "fish": "kifi",
+    "meat": "nama",
+    "horse": "doki",
+    "mother": "uwa"
 }
 
 yoruba_dictionary = {
-    "wa": "come",
-    "lọ": "go",
-    "jẹ": "eat",
-    "mu": "drink",
-    "sùn": "sleep",
-    "mọ": "know",
-    "ile": "house",
-    "omi": "water",
-    "ounjẹ": "food",
-    "iná": "fire",
-    "ọkọ": "car",
-    "dara": "good",
-    "ile-iwe": "school",
-    "owo": "money",
-    "loni": "today",
-    "ola": "tomorrow",
-    "ẹja": "fish",
-    "eran": "meat",
-    "ẹṣin": "horse",
-    "iya": "mother"
+    "come": "wa",
+    "go": "lọ",
+    "eat": "jẹ",
+    "drink": "mu",
+    "sleep": "sùn",
+    "know": "mọ",
+    "house": "ile",
+    "water": "omi",
+    "food": "ounjẹ",
+    "fire": "iná",
+    "car": "ọkọ",
+    "good": "dara",
+    "school": "ile-iwe",
+    "money": "owo",
+    "today": "loni",
+    "tomorrow": "ola",
+    "fish": "ẹja",
+    "meat": "eran",
+    "horse": "ẹṣin",
+    "mother": "iya"
 }
 
 igala_dictionary = {
-    "lẹ": "come",
-    "lọ": "go",
-    "jẹ": "eat",
-    "mu": "drink",
-    "sun": "sleep",
-    "mọ": "know",
-    "ọgba": "house",
-    "omi": "water",
-    "unyin": "food",
-    "ina": "fire",
-    "moto": "car",
-    "ọma": "good",
-    "uwewe": "school",
-    "owo": "money",
-    "loni": "today",
-    "ọjọ": "tomorrow",
-    "eja": "fish",
-    "eran": "meat",
-    "ejin": "horse",
-    "iye": "mother"
+    "come": "lẹ",
+    "go": "lọ",
+    "eat": "jẹ",
+    "drink": "mu",
+    "sleep": "sun",
+    "know": "mọ",
+    "house": "ọgba",
+    "water": "omi",
+    "food": "unyin",
+    "fire": "ina",
+    "car": "moto",
+    "good": "ọma",
+    "school": "uwewe",
+    "money": "owo",
+    "today": "loni",
+    "tomorrow": "ọjọ",
+    "fish": "eja",
+    "meat": "eran",
+    "horse": "ejin",
+    "mother": "iye"
 }
 
 tiv_dictionary = {
-    "za": "come",
-    "gher": "go",
-    "ya": "eat",
-    "nom": "drink",
-    "ve": "sleep",
-    "fa": "know",
-    "ye": "house",
-    "mnger": "water",
-    "yam": "food",
-    "usu": "fire",
-    "moto": "car",
-    "eren": "good",
-    "sukuru": "school",
-    "iniav": "money",
-    "heny": "today",
-    "uern": "tomorrow",
-    "iior": "fish",
-    "nam": "meat",
-    "kpentu": "horse",
-    "namen": "mother"
+    "come": "za",
+    "go": "gher",
+    "eat": "ya",
+    "drink": "nom",
+    "sleep": "ve",
+    "know": "fa",
+    "house": "ye",
+    "water": "mnger",
+    "food": "yam",
+    "fire": "usu",
+    "car": "moto",
+    "good": "eren",
+    "school": "sukuru",
+    "money": "iniav",
+    "today": "heny",
+    "tomorrow": "uern",
+    "fish": "iior",
+    "meat": "nam",
+    "horse": "kpentu",
+    "mother": "namen"
 }
 
 igbo_dictionary = {
-    "bia": "come",
-    "ga": "go",
-    "rie": "eat",
-    "ṅụọ": "drink",
-    "nara": "sleep",
-    "mara": "know",
-    "ụlọ": "house",
-    "mmiri": "water",
-    "nri": "food",
-    "oku": "fire",
-    "ugbo": "car",
-    "oma": "good",
-    "akwụkwọ": "school",
-    "ego": "money",
-    "taata": "today",
-    "echi": "tomorrow",
-    "azụ": "fish",
-    "anụ": "meat",
-    "nyịnya": "horse",
-    "nne": "mother"
+    "come": "bia",
+    "go": "ga",
+    "eat": "rie",
+    "drink": "ṅụọ",
+    "sleep": "nara",
+    "know": "mara",
+    "house": "ụlọ",
+    "water": "mmiri",
+    "food": "nri",
+    "fire": "oku",
+    "car": "ugbo",
+    "good": "oma",
+    "school": "akwụkwọ",
+    "money": "ego",
+    "today": "taata",
+    "tomorrow": "echi",
+    "fish": "azụ",
+    "meat": "anụ",
+    "horse": "nyịnya",
+    "mother": "nne"
 }
 
 
-def main():
+# Creating the main window
 
-    print("=== MULTILINGUAL TRANSLATION SYSTEM ===")
+window = Tk()
 
-    while True:
+window.title("NAIJA TRANSLATION")
 
-        print("\nSelect a language to use:")
-        print("a = Hausa")
-        print("b = Yoruba")
-        print("c = Igala")
-        print("d = Tiv")
-        print("e = Igbo")
-
-        choice = input("\nEnter your choice (a/b/c/d/e): ").strip().lower()
-
-        if choice == "a":
-            selected_dict = hausa_dictionary
-            lang_name = "Hausa"
-
-        elif choice == "b":
-            selected_dict = yoruba_dictionary
-            lang_name = "Yoruba"
-
-        elif choice == "c":
-            selected_dict = igala_dictionary
-            lang_name = "Igala"
-
-        elif choice == "d":
-            selected_dict = tiv_dictionary
-            lang_name = "Tiv"
-
-        elif choice == "e":
-            selected_dict = igbo_dictionary
-            lang_name = "Igbo"
-
-        else:
-            print("Invalid entry choice!")
-            continue
-
-        print(f"\n--- Loaded {lang_name} Dictionary ---")
-
-        while True:
-
-            word = input(
-                f"Enter a {lang_name} word to translate: "
-            ).strip().lower()
-
-            if word in selected_dict:
-                print(
-                    f"Translation: '{word}' means "
-                    f"'{selected_dict[word]}'"
-                )
-
-            else:
-                print(
-                    f"Sorry, we don't have '{word}' "
-                    "in the dictionary."
-                )
-
-            again = input(
-                "\nDo you want to translate another word? (yes/no): "
-            ).strip().lower()
-
-            if again == "yes":
-                continue
-
-            elif again == "no":
-                break
-
-            else:
-                print("Invalid response. Please enter yes or no.")
-
-        another_language = input(
-            "\nDo you want to use another language? (yes/no): "
-        ).strip().lower()
-
-        if another_language == "no":
-            print("\nThank you for using our Multilingual Dictionary!")
-            break
+window.geometry("500x350")
 
 
-if __name__ == "__main__":
-    main()
+# Selecting a language
+
+language_label = Label(
+    window,
+    text="Select a Language",
+    font=("Arial", 12)
+)
+
+language_label.pack(pady=10)
+
+
+language_choice = StringVar()
+
+language_dropdown = ttk.Combobox(
+    window,
+    textvariable=language_choice,
+    values=["Hausa", "Yoruba", "Igala", "Tiv", "Igbo"],
+    state="readonly"
+)
+
+language_dropdown.pack(pady=5)
+
+language_dropdown.set("Hausa")
+
+
+# Creating the word input section
+
+word_label = Label(
+    window,
+    text="Enter English Word:",
+    font=("Arial", 12)
+)
+
+word_label.pack(pady=10)
+
+
+entry = Entry(
+    window,
+    font=("Arial", 12),
+    width=25
+)
+
+entry.pack(pady=5)
+
+
+# Creating the translation display
+
+result = StringVar()
+
+result_label = Label(
+    window,
+    textvariable=result,
+    font=("Arial", 12)
+)
+
+result_label.pack(pady=15)
+
+
+# Translation function
+
+def search_word():
+
+    word = entry.get().strip().lower()
+
+    selected_language = language_choice.get()
+
+    if selected_language == "Hausa":
+        selected_dict = hausa_dictionary
+
+    elif selected_language == "Yoruba":
+        selected_dict = yoruba_dictionary
+
+    elif selected_language == "Igala":
+        selected_dict = igala_dictionary
+
+    elif selected_language == "Tiv":
+        selected_dict = tiv_dictionary
+
+    elif selected_language == "Igbo":
+        selected_dict = igbo_dictionary
+
+    else:
+        result.set("Please select a language.")
+        return
+
+    if word in selected_dict:
+
+        result.set(
+            f"Translation: {selected_dict[word]}"
+        )
+
+    else:
+
+        result.set(
+            f"Sorry, '{word}' was not found in the dictionary."
+        )
+
+
+# Creating the translate button
+
+button = Button(
+    window,
+    text="Translate",
+    font=("Arial", 12),
+    command=search_word
+)
+
+button.pack(pady=10)
+
+
+# Running the program
+
+window.mainloop()
